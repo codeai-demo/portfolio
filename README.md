@@ -12,3 +12,4 @@ Open `index.html` in the browser. No build step.
 
 ## Notes
 This repo is part of my learning journey: one commit at a time.
+## Projects
